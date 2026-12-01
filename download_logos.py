@@ -577,7 +577,7 @@ def expected_keys():
         return sorted(ARTICLES)
     keys = set(m.lower() for m in
                re.findall(r'data-(?:home|away)-key="([^"]+)"', h))
-    keys |= {"fcb", "rm", "ars"}
+    keys |= {"fcb", "rm", "com"}
     keys |= set(re.findall(r'src="img/([a-z0-9_-]+)\.png"', h))
     return sorted(keys)
 

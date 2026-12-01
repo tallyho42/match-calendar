@@ -7,8 +7,8 @@ updates.json:
 {
   "prune_days": 10,                       # optional, default 10 (matches page's display window)
   "updates": [
-    {"teams": "Arsenal – Brentford", "date": "2027-01-06",   # teams text + CURRENT data-date day
-     "new": "2027-01-05T20:30:00"},                          # new local (Czech) datetime
+    {"teams": "Atalanta – Como 1907", "date": "2027-01-06",  # teams text + CURRENT data-date day
+     "new": "2027-01-06T20:45:00"},                          # new local (Czech) datetime
     {"teams": "Real Madrid – Celta", "date": "2026-11-22", "tba": true}   # time unknown again
   ],
   "remove": [                             # optional: cancelled matches, outdated placeholders
@@ -59,14 +59,14 @@ def setdt(a, iso, tba=False):
     return a
 
 
-TRACKED = {'fcb', 'rm', 'ars', 'CZE', 'FRA', 'SPA'}
+TRACKED = {'fcb', 'rm', 'com', 'CZE', 'FRA', 'SPA'}
 
 
 def side(name, key):
     src = 'img/%s.png' % key.lower()
     if not os.path.exists(os.path.join(os.path.dirname(os.path.abspath(path)), src)):
         print('  WARNING missing logo', src)
-    if key in ('fcb', 'rm', 'ars'):
+    if key in ('fcb', 'rm', 'com'):
         fallback = ('<svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true">'
                     '<use href="#badge-%s"/></svg>' % key)
     else:

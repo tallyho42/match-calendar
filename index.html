@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Matchday — FC Barcelona · Real Madrid · Arsenal</title>
+<title>Matchday — FC Barcelona · Real Madrid · Como 1907</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -21,7 +21,7 @@
     --fcb-b: #1B4B9B;
     --rm-a: #F4F4F6;
     --rm-b: #D4AF37;
-    --ars-a: #EF0107;
+    --com-a: #2F86D6;
     --gold: #FFD84D;
     --nat: #4FC3F7;
   }
@@ -129,7 +129,7 @@
   .team-tab .tt-icon .tt-logo { width: 30px; height: 36px; object-fit: contain; filter: grayscale(0.6) opacity(0.6); transition: filter .18s ease; }
   .team-tab .tt-all {
     width: 30px; height: 36px; border-radius: 8px;
-    background: conic-gradient(var(--fcb-a) 0 25%, var(--fcb-b) 0 50%, var(--rm-b) 0 75%, var(--ars-a) 0 100%);
+    background: conic-gradient(var(--fcb-a) 0 25%, var(--fcb-b) 0 50%, var(--rm-b) 0 75%, var(--com-a) 0 100%);
     opacity: 0.55; transition: opacity .18s ease;
   }
   .team-tab.active { background: var(--lime-soft); border-color: var(--lime); color: var(--ink); }
@@ -236,7 +236,7 @@
   }
   .t-fcb::before { background: linear-gradient(180deg, var(--fcb-a), var(--fcb-b)); }
   .t-rm::before { background: linear-gradient(180deg, var(--rm-a), var(--rm-b)); }
-  .t-ars::before { background: var(--ars-a); }
+  .t-com::before { background: var(--com-a); }
   .t-shared::before { background: var(--gold); }
   .t-nat::before { background: var(--nat); }
   .show-team-accent .match-card::before { opacity: 1; }
@@ -277,7 +277,7 @@
     padding: 3px 8px; border-radius: 999px; white-space: nowrap;
   }
   .comp-laliga { background: rgba(76,134,201,0.16); color: #7FB2E8; border: 1px solid rgba(76,134,201,0.4); }
-  .comp-epl { background: rgba(185,140,224,0.14); color: #C7A2EC; border: 1px solid rgba(185,140,224,0.38); }
+  .comp-seriea { background: rgba(45,196,160,0.14); color: #6FDCC0; border: 1px solid rgba(45,196,160,0.4); }
   .comp-friendly { background: rgba(165,0,68,0.18); color: #FF7BA3; border: 1px solid rgba(165,0,68,0.45); }
   .comp-draw { background: rgba(255,216,77,0.10); color: var(--gold); border: 1px dashed rgba(255,216,77,0.5); }
   .comp-chl { background: rgba(255,216,77,0.14); color: var(--gold); border: 1px solid rgba(255,216,77,0.45); }
@@ -357,12 +357,11 @@
       </g>
       <path d="M20 2 L36 8 V26 C36 38 20 46 20 46 C20 46 4 38 4 26 V8 Z" fill="none" stroke="#D4AF37" stroke-width="1.6"/>
     </symbol>
-    <symbol id="badge-ars" viewBox="0 0 40 48">
+    <symbol id="badge-com" viewBox="0 0 40 48">
       <g clip-path="url(#shield-clip)">
-        <rect x="4" y="2" width="32" height="44" fill="#EF0107"/>
-        <rect x="4" y="2" width="32" height="10" fill="#FFFFFF"/>
-        <text x="20" y="10.4" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="7" font-weight="700" fill="#EF0107">AFC</text>
-        <text x="20" y="32" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">ARS</text>
+        <rect x="4" y="2" width="32" height="44" fill="#10406A"/>
+        <text x="20" y="17" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="7" font-weight="700" fill="#FFFFFF">1907</text>
+        <text x="20" y="28" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">COMO</text>
       </g>
       <path d="M20 2 L36 8 V26 C36 38 20 46 20 46 C20 46 4 38 4 26 V8 Z" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="1.4"/>
     </symbol>
@@ -376,7 +375,7 @@
       <div>
         <p class="kicker">Spoiler-free rozpis</p>
         <h1>MATCHDAY</h1>
-        <p class="season">Sezóna 2026/27 · Barça × Real × Arsenal</p>
+        <p class="season">Sezóna 2026/27 · Barça × Real × Como</p>
       </div>
       <div class="hero-badges">
         <div class="today-pill" id="todayBadge">
@@ -388,12 +387,12 @@
           </svg>
           <span id="todayBadgeDate">–</span>
         </div>
-        <div class="updated-pill" id="updatedPill" data-updated="2026-12-01T14:24:00">
+        <div class="updated-pill" id="updatedPill" data-updated="2026-12-01T14:31:00">
           <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <polyline points="1 4 1 10 7 10"></polyline>
             <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
           </svg>
-          <span>Aktualizováno 01.12.2026 · 14:24</span>
+          <span>Aktualizováno 01.12.2026 · 14:31</span>
         </div>
       </div>
     </div>
@@ -410,7 +409,7 @@
       <button class="team-tab" data-team="all"><span class="tt-icon"><span class="tt-all"></span></span>Vše</button>
       <button class="team-tab active" data-team="fcb"><span class="tt-icon"><img class="tt-logo" src="img/fcb.png" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg style="display:none" viewBox="0 0 40 48"><use href="#badge-fcb"/></svg></span>Barça</button>
       <button class="team-tab" data-team="rm"><span class="tt-icon"><img class="tt-logo" src="img/rm.png" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg style="display:none" viewBox="0 0 40 48"><use href="#badge-rm"/></svg></span>Real</button>
-      <button class="team-tab" data-team="ars"><span class="tt-icon"><img class="tt-logo" src="img/ars.png" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg style="display:none" viewBox="0 0 40 48"><use href="#badge-ars"/></svg></span>Arsenal</button>
+      <button class="team-tab" data-team="com"><span class="tt-icon"><img class="tt-logo" src="img/com.png" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span>Como</button>
       <button class="team-tab" data-team="nat"><span class="tt-icon"><svg viewBox="0 0 24 24" width="30" height="36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v18"></path><path d="M5 4h13l-3 4 3 4H5"></path></svg></span>Národní</button>
     </nav>
   </header>
@@ -431,13 +430,13 @@
   <main class="schedule" id="scheduleRoot">
     <section class="month-group" data-month="2026-11">
       <div class="month-header"><span>Listopad 2026</span></div>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2026-11-21T18:30:00" data-teams="Newcastle United – Arsenal" data-when="So 21.11.2026 · 18:30" data-comp-label="Premier League" data-home="Newcastle United" data-away="Arsenal" data-home-key="NEW" data-away-key="ars">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/new.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">NEW</span></span><span class="name">Newcastle United</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2026-11-21T15:00:00" data-teams="Como 1907 – Cagliari" data-when="So 21.11.2026 · 15:00" data-comp-label="Serie A" data-home="Como 1907" data-away="Cagliari" data-home-key="com" data-away-key="CAG">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/cag.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">CAG</span></span><span class="name">Cagliari</span></div></div>
         <div class="mc-meta">
           <span class="mc-day">So</span>
           <span class="mc-date">21.11</span>
-          <span class="mc-time">18:30</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-time">15:00</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
       <article class="match-card t-rm" data-team="rm" data-competition="laliga" data-date="2026-11-21T21:00:00" data-teams="Real Madrid – Celta" data-when="So 21.11.2026 · 21:00" data-comp-label="La Liga" data-home="Real Madrid" data-away="Celta" data-home-key="rm" data-away-key="CEL">
@@ -467,8 +466,8 @@
           <span class="comp-chip comp-chl">UCL</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="chl" data-date="2026-11-24T21:00:00" data-teams="Arsenal – Borussia Dortmund" data-when="Út 24.11.2026 · 21:00" data-comp-label="UCL" data-home="Arsenal" data-away="Borussia Dortmund" data-home-key="ars" data-away-key="BVB">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/bvb.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">BVB</span></span><span class="name">Borussia Dortmund</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="chl" data-date="2026-11-24T21:00:00" data-teams="Como 1907 – AEK Athens" data-when="Út 24.11.2026 · 21:00" data-comp-label="UCL" data-home="Como 1907" data-away="AEK Athens" data-home-key="com" data-away-key="AEK">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/aek.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">AEK</span></span><span class="name">AEK Athens</span></div></div>
         <div class="mc-meta">
           <span class="mc-day">Út</span>
           <span class="mc-date">24.11</span>
@@ -503,13 +502,13 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2026-11-29T17:30:00" data-teams="Arsenal – Manchester City" data-when="Ne 29.11.2026 · 17:30" data-comp-label="Premier League" data-home="Arsenal" data-away="Manchester City" data-home-key="ars" data-away-key="MCI">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/mci.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">MCI</span></span><span class="name">Manchester City</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2026-11-29T20:45:00" data-teams="Como 1907 – Juventus" data-when="Ne 29.11.2026 · 20:45" data-comp-label="Serie A" data-home="Como 1907" data-away="Juventus" data-home-key="com" data-away-key="JUV">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/juv.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">JUV</span></span><span class="name">Juventus</span></div></div>
         <div class="mc-meta">
           <span class="mc-day">Ne</span>
           <span class="mc-date">29.11</span>
-          <span class="mc-time">17:30</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-time">20:45</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
     </section>
@@ -524,13 +523,13 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2026-12-02T21:15:00" data-teams="Brentford – Arsenal" data-when="St 02.12.2026 · 21:15" data-comp-label="Premier League" data-home="Brentford" data-away="Arsenal" data-home-key="BRE" data-away-key="ars">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/bre.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">BRE</span></span><span class="name">Brentford</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="cup" data-date="2026-12-02T21:00:00" data-teams="Como 1907 – Cremonese" data-when="St 02.12.2026 · 21:00" data-comp-label="Coppa Italia" data-home="Como 1907" data-away="Cremonese" data-home-key="com" data-away-key="CRE">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/cre.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">CRE</span></span><span class="name">Cremonese</span></div></div>
         <div class="mc-meta">
           <span class="mc-day">St</span>
           <span class="mc-date">02.12</span>
-          <span class="mc-time">21:15</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-time">21:00</span>
+          <span class="comp-chip comp-cup">Coppa Italia</span>
         </div>
       </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2026-12-02T21:30:00" data-teams="FC Barcelona – Atlético de Madrid" data-when="St 02.12.2026 · 21:30" data-comp-label="La Liga" data-home="FC Barcelona" data-away="Atlético de Madrid" data-home-key="fcb" data-away-key="ATM">
@@ -540,6 +539,15 @@
           <span class="mc-date">02.12</span>
           <span class="mc-time">21:30</span>
           <span class="comp-chip comp-laliga">La Liga</span>
+        </div>
+      </article>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2026-12-05T15:00:00" data-teams="Monza – Como 1907" data-when="So 05.12.2026 · 15:00" data-comp-label="Serie A" data-home="Monza" data-away="Como 1907" data-home-key="MON" data-away-key="com">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/mon.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">MON</span></span><span class="name">Monza</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div></div>
+        <div class="mc-meta">
+          <span class="mc-day">So</span>
+          <span class="mc-date">05.12</span>
+          <span class="mc-time">15:00</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2026-12-05T21:00:00" data-teams="FC Barcelona – Celta" data-when="So 05.12.2026 · 21:00" data-comp-label="La Liga" data-home="FC Barcelona" data-away="Celta" data-home-key="fcb" data-away-key="CEL">
@@ -560,15 +568,6 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2026-12-06T17:30:00" data-teams="Tottenham Hotspur – Arsenal" data-when="Ne 06.12.2026 · 17:30" data-comp-label="Premier League" data-home="Tottenham Hotspur" data-away="Arsenal" data-home-key="TOT" data-away-key="ars">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/tot.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">TOT</span></span><span class="name">Tottenham Hotspur</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div></div>
-        <div class="mc-meta">
-          <span class="mc-day">Ne</span>
-          <span class="mc-date">06.12</span>
-          <span class="mc-time">17:30</span>
-          <span class="comp-chip comp-epl">Premier League</span>
-        </div>
-      </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="chl" data-date="2026-12-08T21:00:00" data-teams="FC Barcelona – Manchester City" data-when="Út 08.12.2026 · 21:00" data-comp-label="UCL" data-home="FC Barcelona" data-away="Manchester City" data-home-key="fcb" data-away-key="MCI">
         <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/fcb.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-fcb"/></svg></span><span class="name tracked">FC Barcelona</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/mci.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">MCI</span></span><span class="name">Manchester City</span></div></div>
         <div class="mc-meta">
@@ -578,8 +577,17 @@
           <span class="comp-chip comp-chl">UCL</span>
         </div>
       </article>
-      <article class="match-card t-shared" data-team="rm,ars" data-competition="chl" data-date="2026-12-09T21:00:00" data-teams="Arsenal – Real Madrid" data-when="St 09.12.2026 · 21:00" data-comp-label="UCL" data-home="Arsenal" data-away="Real Madrid" data-home-key="ars" data-away-key="rm">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/rm.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-rm"/></svg></span><span class="name tracked">Real Madrid</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="chl" data-date="2026-12-09T18:45:00" data-teams="Real Betis – Como 1907" data-when="St 09.12.2026 · 18:45" data-comp-label="UCL" data-home="Real Betis" data-away="Como 1907" data-home-key="BET" data-away-key="com">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/bet.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">BET</span></span><span class="name">Real Betis</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div></div>
+        <div class="mc-meta">
+          <span class="mc-day">St</span>
+          <span class="mc-date">09.12</span>
+          <span class="mc-time">18:45</span>
+          <span class="comp-chip comp-chl">UCL</span>
+        </div>
+      </article>
+      <article class="match-card t-rm" data-team="rm" data-competition="chl" data-date="2026-12-09T21:00:00" data-teams="Arsenal – Real Madrid" data-when="St 09.12.2026 · 21:00" data-comp-label="UCL" data-home="Arsenal" data-away="Real Madrid" data-home-key="ARS" data-away-key="rm">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">ARS</span></span><span class="name">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/rm.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-rm"/></svg></span><span class="name tracked">Real Madrid</span></div></div>
         <div class="mc-meta">
           <span class="mc-day">St</span>
           <span class="mc-date">09.12</span>
@@ -605,13 +613,13 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2026-12-13T15:00:00" data-teams="Arsenal – Bournemouth" data-when="Ne 13.12.2026 · 15:00" data-comp-label="Premier League" data-home="Arsenal" data-away="Bournemouth" data-home-key="ars" data-away-key="BOU">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/bou.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">BOU</span></span><span class="name">Bournemouth</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2026-12-12T20:45:00" data-teams="Como 1907 – Bologna" data-when="So 12.12.2026 · 20:45" data-comp-label="Serie A" data-home="Como 1907" data-away="Bologna" data-home-key="com" data-away-key="BOL">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/bol.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">BOL</span></span><span class="name">Bologna</span></div></div>
         <div class="mc-meta">
-          <span class="mc-day">Ne</span>
-          <span class="mc-date">13.12</span>
-          <span class="mc-time">15:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-day">So</span>
+          <span class="mc-date">12.12</span>
+          <span class="mc-time">20:45</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
       <article class="match-card t-rm" data-team="rm" data-competition="laliga" data-date="2026-12-13T21:00:00" data-teams="Real Madrid – CA Osasuna" data-when="Ne 13.12.2026 · 21:00" data-comp-label="La Liga" data-home="Real Madrid" data-away="CA Osasuna" data-home-key="rm" data-away-key="OSA">
@@ -632,6 +640,24 @@
           <span class="comp-chip comp-cup">Copa del Rey</span>
         </div>
       </article>
+      <article class="match-card t-rm" data-team="rm" data-competition="cup" data-date="2026-12-16T00:00:00" data-teams="Real — 1/16 finále, soupeř po losu" data-when="St 16.12.2026 · čas TBA" data-comp-label="Copa del Rey">
+        <div class="mc-special">Real — 1/16 finále, soupeř po losu</div>
+        <div class="mc-meta">
+          <span class="mc-day">St</span>
+          <span class="mc-date">16.12</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-cup">Copa del Rey</span>
+        </div>
+      </article>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2026-12-19T18:00:00" data-teams="AC Milan – Como 1907" data-when="So 19.12.2026 · 18:00" data-comp-label="Serie A" data-home="AC Milan" data-away="Como 1907" data-home-key="MIL" data-away-key="com">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/mil.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">MIL</span></span><span class="name">AC Milan</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div></div>
+        <div class="mc-meta">
+          <span class="mc-day">So</span>
+          <span class="mc-date">19.12</span>
+          <span class="mc-time">18:00</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
+        </div>
+      </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2026-12-19T21:00:00" data-teams="FC Barcelona – Real Sociedad" data-when="So 19.12.2026 · 21:00" data-comp-label="La Liga" data-home="FC Barcelona" data-away="Real Sociedad" data-home-key="fcb" data-away-key="RSO">
         <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/fcb.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-fcb"/></svg></span><span class="name tracked">FC Barcelona</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/rso.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">RSO</span></span><span class="name">Real Sociedad</span></div></div>
         <div class="mc-meta">
@@ -639,15 +665,6 @@
           <span class="mc-date">19.12</span>
           <span class="mc-time">21:00</span>
           <span class="comp-chip comp-laliga">La Liga</span>
-        </div>
-      </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2026-12-20T17:30:00" data-teams="Arsenal – Manchester United" data-when="Ne 20.12.2026 · 17:30" data-comp-label="Premier League" data-home="Arsenal" data-away="Manchester United" data-home-key="ars" data-away-key="MUN">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/mun.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">MUN</span></span><span class="name">Manchester United</span></div></div>
-        <div class="mc-meta">
-          <span class="mc-day">Ne</span>
-          <span class="mc-date">20.12</span>
-          <span class="mc-time">17:30</span>
-          <span class="comp-chip comp-epl">Premier League</span>
         </div>
       </article>
       <article class="match-card t-rm" data-team="rm" data-competition="laliga" data-date="2026-12-20T21:00:00" data-teams="RC Deportivo – Real Madrid" data-when="Ne 20.12.2026 · 21:00" data-comp-label="La Liga" data-home="RC Deportivo" data-away="Real Madrid" data-home-key="DEP" data-away-key="rm">
@@ -659,36 +676,9 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2026-12-27T20:00:00" data-teams="Crystal Palace – Arsenal" data-when="Ne 27.12.2026 · 20:00" data-comp-label="Premier League" data-home="Crystal Palace" data-away="Arsenal" data-home-key="CRY" data-away-key="ars">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/cry.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">CRY</span></span><span class="name">Crystal Palace</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div></div>
-        <div class="mc-meta">
-          <span class="mc-day">Ne</span>
-          <span class="mc-date">27.12</span>
-          <span class="mc-time">20:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
-        </div>
-      </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2026-12-30T20:30:00" data-teams="Fulham – Arsenal" data-when="St 30.12.2026 · 20:30" data-comp-label="Premier League" data-home="Fulham" data-away="Arsenal" data-home-key="FUL" data-away-key="ars">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ful.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">FUL</span></span><span class="name">Fulham</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div></div>
-        <div class="mc-meta">
-          <span class="mc-day">St</span>
-          <span class="mc-date">30.12</span>
-          <span class="mc-time">20:30</span>
-          <span class="comp-chip comp-epl">Premier League</span>
-        </div>
-      </article>
     </section>
     <section class="month-group" data-month="2027-01">
       <div class="month-header"><span>Leden 2027</span></div>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-01-02T16:00:00" data-teams="Arsenal – Ipswich Town" data-when="So 02.01.2027 · 16:00" data-comp-label="Premier League" data-home="Arsenal" data-away="Ipswich Town" data-home-key="ars" data-away-key="IPS">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ips.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">IPS</span></span><span class="name">Ipswich Town</span></div></div>
-        <div class="mc-meta">
-          <span class="mc-day">So</span>
-          <span class="mc-date">02.01</span>
-          <span class="mc-time">16:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
-        </div>
-      </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-01-03T00:00:00" data-teams="RCD Espanyol de Barcelona – FC Barcelona" data-when="Ne 03.01.2027 · čas TBA" data-comp-label="La Liga" data-home="RCD Espanyol de Barcelona" data-away="FC Barcelona" data-home-key="ESP" data-away-key="fcb">
         <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/esp.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">ESP</span></span><span class="name">RCD Espanyol de Barcelona</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/fcb.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-fcb"/></svg></span><span class="name tracked">FC Barcelona</span></div></div>
         <div class="mc-meta">
@@ -707,13 +697,22 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-01-05T20:30:00" data-teams="Arsenal – Brentford" data-when="Út 05.01.2027 · 20:30" data-comp-label="Premier League" data-home="Arsenal" data-away="Brentford" data-home-key="ars" data-away-key="BRE">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/bre.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">BRE</span></span><span class="name">Brentford</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-01-03T15:00:00" data-teams="Como 1907 – Lecce" data-when="Ne 03.01.2027 · 15:00" data-comp-label="Serie A" data-home="Como 1907" data-away="Lecce" data-home-key="com" data-away-key="LEC">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/lec.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">LEC</span></span><span class="name">Lecce</span></div></div>
         <div class="mc-meta">
-          <span class="mc-day">Út</span>
-          <span class="mc-date">05.01</span>
-          <span class="mc-time">20:30</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">03.01</span>
+          <span class="mc-time">15:00</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
+        </div>
+      </article>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-01-06T18:00:00" data-teams="Atalanta – Como 1907" data-when="St 06.01.2027 · 18:00" data-comp-label="Serie A" data-home="Atalanta" data-away="Como 1907" data-home-key="ATA" data-away-key="com">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ata.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">ATA</span></span><span class="name">Atalanta</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div></div>
+        <div class="mc-meta">
+          <span class="mc-day">St</span>
+          <span class="mc-date">06.01</span>
+          <span class="mc-time">18:00</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-01-10T00:00:00" data-teams="CA Osasuna – FC Barcelona" data-when="Ne 10.01.2027 · čas TBA" data-comp-label="La Liga" data-home="CA Osasuna" data-away="FC Barcelona" data-home-key="OSA" data-away-key="fcb">
@@ -734,13 +733,13 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-01-16T16:00:00" data-teams="Hull City – Arsenal" data-when="So 16.01.2027 · 16:00" data-comp-label="Premier League" data-home="Hull City" data-away="Arsenal" data-home-key="HUL" data-away-key="ars">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/hul.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">HUL</span></span><span class="name">Hull City</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-01-10T12:30:00" data-teams="Como 1907 – Lazio" data-when="Ne 10.01.2027 · 12:30" data-comp-label="Serie A" data-home="Como 1907" data-away="Lazio" data-home-key="com" data-away-key="LAZ">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/laz.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">LAZ</span></span><span class="name">Lazio</span></div></div>
         <div class="mc-meta">
-          <span class="mc-day">So</span>
-          <span class="mc-date">16.01</span>
-          <span class="mc-time">16:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">10.01</span>
+          <span class="mc-time">12:30</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-01-17T00:00:00" data-teams="FC Barcelona – Elche CF" data-when="Ne 17.01.2027 · čas TBA" data-comp-label="La Liga" data-home="FC Barcelona" data-away="Elche CF" data-home-key="fcb" data-away-key="ELC">
@@ -761,6 +760,15 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-01-17T00:00:00" data-teams="Cagliari – Como 1907" data-when="Ne 17.01.2027 · čas TBA" data-comp-label="Serie A" data-home="Cagliari" data-away="Como 1907" data-home-key="CAG" data-away-key="com">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/cag.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">CAG</span></span><span class="name">Cagliari</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div></div>
+        <div class="mc-meta">
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">17.01</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
+        </div>
+      </article>
       <article class="match-card t-rm" data-team="rm" data-competition="chl" data-date="2027-01-19T21:00:00" data-teams="Real Madrid – LASK" data-when="Út 19.01.2027 · 21:00" data-comp-label="UCL" data-home="Real Madrid" data-away="LASK" data-home-key="rm" data-away-key="LAS">
         <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/rm.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-rm"/></svg></span><span class="name tracked">Real Madrid</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/las.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">LAS</span></span><span class="name">LASK</span></div></div>
         <div class="mc-meta">
@@ -779,22 +787,13 @@
           <span class="comp-chip comp-chl">UCL</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="chl" data-date="2027-01-20T21:00:00" data-teams="Real Betis – Arsenal" data-when="St 20.01.2027 · 21:00" data-comp-label="UCL" data-home="Real Betis" data-away="Arsenal" data-home-key="BET" data-away-key="ars">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/bet.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">BET</span></span><span class="name">Real Betis</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="chl" data-date="2027-01-20T21:00:00" data-teams="Como 1907 – Paris Saint-Germain" data-when="St 20.01.2027 · 21:00" data-comp-label="UCL" data-home="Como 1907" data-away="Paris Saint-Germain" data-home-key="com" data-away-key="PSG">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/psg.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">PSG</span></span><span class="name">Paris Saint-Germain</span></div></div>
         <div class="mc-meta">
           <span class="mc-day">St</span>
           <span class="mc-date">20.01</span>
           <span class="mc-time">21:00</span>
           <span class="comp-chip comp-chl">UCL</span>
-        </div>
-      </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-01-23T18:30:00" data-teams="Arsenal – Newcastle United" data-when="So 23.01.2027 · 18:30" data-comp-label="Premier League" data-home="Arsenal" data-away="Newcastle United" data-home-key="ars" data-away-key="NEW">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/new.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">NEW</span></span><span class="name">Newcastle United</span></div></div>
-        <div class="mc-meta">
-          <span class="mc-day">So</span>
-          <span class="mc-date">23.01</span>
-          <span class="mc-time">18:30</span>
-          <span class="comp-chip comp-epl">Premier League</span>
         </div>
       </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-01-24T00:00:00" data-teams="Deportivo Alavés – FC Barcelona" data-when="Ne 24.01.2027 · čas TBA" data-comp-label="La Liga" data-home="Deportivo Alavés" data-away="FC Barcelona" data-home-key="ALA" data-away-key="fcb">
@@ -815,8 +814,17 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-fcb" data-team="fcb" data-competition="chl" data-date="2027-01-27T21:00:00" data-teams="FC Barcelona – Como 1907" data-when="St 27.01.2027 · 21:00" data-comp-label="UCL" data-home="FC Barcelona" data-away="Como 1907" data-home-key="fcb" data-away-key="COM">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/fcb.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-fcb"/></svg></span><span class="name tracked">FC Barcelona</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">COM</span></span><span class="name">Como 1907</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-01-24T00:00:00" data-teams="Como 1907 – SSC Napoli" data-when="Ne 24.01.2027 · čas TBA" data-comp-label="Serie A" data-home="Como 1907" data-away="SSC Napoli" data-home-key="com" data-away-key="NAP">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/nap.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">NAP</span></span><span class="name">SSC Napoli</span></div></div>
+        <div class="mc-meta">
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">24.01</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
+        </div>
+      </article>
+      <article class="match-card t-shared" data-team="fcb,com" data-competition="chl" data-date="2027-01-27T21:00:00" data-teams="FC Barcelona – Como 1907" data-when="St 27.01.2027 · 21:00" data-comp-label="UCL" data-home="FC Barcelona" data-away="Como 1907" data-home-key="fcb" data-away-key="com">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/fcb.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-fcb"/></svg></span><span class="name tracked">FC Barcelona</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div></div>
         <div class="mc-meta">
           <span class="mc-day">St</span>
           <span class="mc-date">27.01</span>
@@ -826,15 +834,6 @@
       </article>
       <article class="match-card t-rm" data-team="rm" data-competition="chl" data-date="2027-01-27T21:00:00" data-teams="Shakhtar Donetsk – Real Madrid" data-when="St 27.01.2027 · 21:00" data-comp-label="UCL" data-home="Shakhtar Donetsk" data-away="Real Madrid" data-home-key="SHK" data-away-key="rm">
         <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/shk.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">SHK</span></span><span class="name">Shakhtar Donetsk</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/rm.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-rm"/></svg></span><span class="name tracked">Real Madrid</span></div></div>
-        <div class="mc-meta">
-          <span class="mc-day">St</span>
-          <span class="mc-date">27.01</span>
-          <span class="mc-time">21:00</span>
-          <span class="comp-chip comp-chl">UCL</span>
-        </div>
-      </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="chl" data-date="2027-01-27T21:00:00" data-teams="Arsenal – Sabah" data-when="St 27.01.2027 · 21:00" data-comp-label="UCL" data-home="Arsenal" data-away="Sabah" data-home-key="ars" data-away-key="SAB">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/sab.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">SAB</span></span><span class="name">Sabah</span></div></div>
         <div class="mc-meta">
           <span class="mc-day">St</span>
           <span class="mc-date">27.01</span>
@@ -860,13 +859,13 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-01-31T17:30:00" data-teams="Manchester City – Arsenal" data-when="Ne 31.01.2027 · 17:30" data-comp-label="Premier League" data-home="Manchester City" data-away="Arsenal" data-home-key="MCI" data-away-key="ars">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/mci.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">MCI</span></span><span class="name">Manchester City</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-01-31T00:00:00" data-teams="Sassuolo – Como 1907" data-when="Ne 31.01.2027 · čas TBA" data-comp-label="Serie A" data-home="Sassuolo" data-away="Como 1907" data-home-key="SAS" data-away-key="com">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/sas.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">SAS</span></span><span class="name">Sassuolo</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div></div>
         <div class="mc-meta">
           <span class="mc-day">Ne</span>
           <span class="mc-date">31.01</span>
-          <span class="mc-time">17:30</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
     </section>
@@ -881,13 +880,13 @@
           <span class="comp-chip comp-cup">Supercopa</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-02-06T16:00:00" data-teams="Arsenal – Liverpool" data-when="So 06.02.2027 · 16:00" data-comp-label="Premier League" data-home="Arsenal" data-away="Liverpool" data-home-key="ars" data-away-key="LIV">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/liv.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">LIV</span></span><span class="name">Liverpool</span></div></div>
+      <article class="match-card t-rm" data-team="rm" data-competition="cup" data-date="2027-02-03T20:00:00" data-teams="Real Sociedad – Real Madrid" data-when="St 03.02.2027 · 20:00" data-comp-label="Supercopa" data-home="Real Sociedad" data-away="Real Madrid" data-home-key="RSO" data-away-key="rm">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/rso.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">RSO</span></span><span class="name">Real Sociedad</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/rm.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-rm"/></svg></span><span class="name tracked">Real Madrid</span></div></div>
         <div class="mc-meta">
-          <span class="mc-day">So</span>
-          <span class="mc-date">06.02</span>
-          <span class="mc-time">16:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-day">St</span>
+          <span class="mc-date">03.02</span>
+          <span class="mc-time">20:00</span>
+          <span class="comp-chip comp-cup">Supercopa</span>
         </div>
       </article>
       <article class="match-card t-shared" data-team="fcb,rm" data-competition="cup" data-date="2027-02-06T20:00:00" data-teams="Finále Supercopy — vítězové semifinále" data-when="So 06.02.2027 · 20:00" data-comp-label="Supercopa">
@@ -899,13 +898,13 @@
           <span class="comp-chip comp-cup">Supercopa</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-02-10T21:00:00" data-teams="Ipswich Town – Arsenal" data-when="St 10.02.2027 · 21:00" data-comp-label="Premier League" data-home="Ipswich Town" data-away="Arsenal" data-home-key="IPS" data-away-key="ars">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ips.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">IPS</span></span><span class="name">Ipswich Town</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-02-07T00:00:00" data-teams="Como 1907 – Monza" data-when="Ne 07.02.2027 · čas TBA" data-comp-label="Serie A" data-home="Como 1907" data-away="Monza" data-home-key="com" data-away-key="MON">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/mon.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">MON</span></span><span class="name">Monza</span></div></div>
         <div class="mc-meta">
-          <span class="mc-day">St</span>
-          <span class="mc-date">10.02</span>
-          <span class="mc-time">21:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">07.02</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-02-14T00:00:00" data-teams="Villarreal CF – FC Barcelona" data-when="Ne 14.02.2027 · čas TBA" data-comp-label="La Liga" data-home="Villarreal CF" data-away="FC Barcelona" data-home-key="VIL" data-away-key="fcb">
@@ -926,13 +925,13 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-02-20T16:00:00" data-teams="Arsenal – Fulham" data-when="So 20.02.2027 · 16:00" data-comp-label="Premier League" data-home="Arsenal" data-away="Fulham" data-home-key="ars" data-away-key="FUL">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ful.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">FUL</span></span><span class="name">Fulham</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-02-14T00:00:00" data-teams="Bologna – Como 1907" data-when="Ne 14.02.2027 · čas TBA" data-comp-label="Serie A" data-home="Bologna" data-away="Como 1907" data-home-key="BOL" data-away-key="com">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/bol.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">BOL</span></span><span class="name">Bologna</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div></div>
         <div class="mc-meta">
-          <span class="mc-day">So</span>
-          <span class="mc-date">20.02</span>
-          <span class="mc-time">16:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">14.02</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-02-21T00:00:00" data-teams="FC Barcelona – Levante UD" data-when="Ne 21.02.2027 · čas TBA" data-comp-label="La Liga" data-home="FC Barcelona" data-away="Levante UD" data-home-key="fcb" data-away-key="LEV">
@@ -953,13 +952,13 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-02-27T16:00:00" data-teams="Manchester United – Arsenal" data-when="So 27.02.2027 · 16:00" data-comp-label="Premier League" data-home="Manchester United" data-away="Arsenal" data-home-key="MUN" data-away-key="ars">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/mun.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">MUN</span></span><span class="name">Manchester United</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-02-21T00:00:00" data-teams="Como 1907 – Torino" data-when="Ne 21.02.2027 · čas TBA" data-comp-label="Serie A" data-home="Como 1907" data-away="Torino" data-home-key="com" data-away-key="TOR">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/tor.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">TOR</span></span><span class="name">Torino</span></div></div>
         <div class="mc-meta">
-          <span class="mc-day">So</span>
-          <span class="mc-date">27.02</span>
-          <span class="mc-time">16:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">21.02</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-02-28T00:00:00" data-teams="Athletic Club – FC Barcelona" data-when="Ne 28.02.2027 · čas TBA" data-comp-label="La Liga" data-home="Athletic Club" data-away="FC Barcelona" data-home-key="ATH" data-away-key="fcb">
@@ -980,18 +979,18 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-02-28T00:00:00" data-teams="Como 1907 – AC Milan" data-when="Ne 28.02.2027 · čas TBA" data-comp-label="Serie A" data-home="Como 1907" data-away="AC Milan" data-home-key="com" data-away-key="MIL">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/mil.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">MIL</span></span><span class="name">AC Milan</span></div></div>
+        <div class="mc-meta">
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">28.02</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
+        </div>
+      </article>
     </section>
     <section class="month-group" data-month="2027-03">
       <div class="month-header"><span>Březen 2027</span></div>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-03-03T21:00:00" data-teams="Arsenal – Crystal Palace" data-when="St 03.03.2027 · 21:00" data-comp-label="Premier League" data-home="Arsenal" data-away="Crystal Palace" data-home-key="ars" data-away-key="CRY">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/cry.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">CRY</span></span><span class="name">Crystal Palace</span></div></div>
-        <div class="mc-meta">
-          <span class="mc-day">St</span>
-          <span class="mc-date">03.03</span>
-          <span class="mc-time">21:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
-        </div>
-      </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-03-07T00:00:00" data-teams="FC Barcelona – Real Betis" data-when="Ne 07.03.2027 · čas TBA" data-comp-label="La Liga" data-home="FC Barcelona" data-away="Real Betis" data-home-key="fcb" data-away-key="BET">
         <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/fcb.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-fcb"/></svg></span><span class="name tracked">FC Barcelona</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/bet.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">BET</span></span><span class="name">Real Betis</span></div></div>
         <div class="mc-meta">
@@ -1010,13 +1009,13 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-03-13T16:00:00" data-teams="Chelsea – Arsenal" data-when="So 13.03.2027 · 16:00" data-comp-label="Premier League" data-home="Chelsea" data-away="Arsenal" data-home-key="CHE" data-away-key="ars">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/che.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">CHE</span></span><span class="name">Chelsea</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-03-07T00:00:00" data-teams="Lecce – Como 1907" data-when="Ne 07.03.2027 · čas TBA" data-comp-label="Serie A" data-home="Lecce" data-away="Como 1907" data-home-key="LEC" data-away-key="com">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/lec.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">LEC</span></span><span class="name">Lecce</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div></div>
         <div class="mc-meta">
-          <span class="mc-day">So</span>
-          <span class="mc-date">13.03</span>
-          <span class="mc-time">16:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">07.03</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-03-14T00:00:00" data-teams="FC Barcelona – RC Deportivo" data-when="Ne 14.03.2027 · čas TBA" data-comp-label="La Liga" data-home="FC Barcelona" data-away="RC Deportivo" data-home-key="fcb" data-away-key="DEP">
@@ -1037,13 +1036,13 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-03-20T16:00:00" data-teams="Arsenal – Sunderland" data-when="So 20.03.2027 · 16:00" data-comp-label="Premier League" data-home="Arsenal" data-away="Sunderland" data-home-key="ars" data-away-key="SUN">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/sun.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">SUN</span></span><span class="name">Sunderland</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-03-14T00:00:00" data-teams="Como 1907 – Udinese" data-when="Ne 14.03.2027 · čas TBA" data-comp-label="Serie A" data-home="Como 1907" data-away="Udinese" data-home-key="com" data-away-key="UDI">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/udi.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">UDI</span></span><span class="name">Udinese</span></div></div>
         <div class="mc-meta">
-          <span class="mc-day">So</span>
-          <span class="mc-date">20.03</span>
-          <span class="mc-time">16:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">14.03</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-03-21T00:00:00" data-teams="Rayo Vallecano – FC Barcelona" data-when="Ne 21.03.2027 · čas TBA" data-comp-label="La Liga" data-home="Rayo Vallecano" data-away="FC Barcelona" data-home-key="RAY" data-away-key="fcb">
@@ -1062,6 +1061,15 @@
           <span class="mc-date">21.03</span>
           <span class="mc-time">--:--</span>
           <span class="comp-chip comp-laliga">La Liga</span>
+        </div>
+      </article>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-03-21T00:00:00" data-teams="Juventus – Como 1907" data-when="Ne 21.03.2027 · čas TBA" data-comp-label="Serie A" data-home="Juventus" data-away="Como 1907" data-home-key="JUV" data-away-key="com">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/juv.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">JUV</span></span><span class="name">Juventus</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div></div>
+        <div class="mc-meta">
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">21.03</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
     </section>
@@ -1085,13 +1093,13 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-04-10T16:00:00" data-teams="Coventry City – Arsenal" data-when="So 10.04.2027 · 16:00" data-comp-label="Premier League" data-home="Coventry City" data-away="Arsenal" data-home-key="COV" data-away-key="ars">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/cov.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">COV</span></span><span class="name">Coventry City</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-04-04T00:00:00" data-teams="Como 1907 – Fiorentina" data-when="Ne 04.04.2027 · čas TBA" data-comp-label="Serie A" data-home="Como 1907" data-away="Fiorentina" data-home-key="com" data-away-key="FIO">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/fio.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">FIO</span></span><span class="name">Fiorentina</span></div></div>
         <div class="mc-meta">
-          <span class="mc-day">So</span>
-          <span class="mc-date">10.04</span>
-          <span class="mc-time">16:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">04.04</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-04-11T00:00:00" data-teams="R. Racing Club – FC Barcelona" data-when="Ne 11.04.2027 · čas TBA" data-comp-label="La Liga" data-home="R. Racing Club" data-away="FC Barcelona" data-home-key="RAC" data-away-key="fcb">
@@ -1112,13 +1120,13 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-04-17T16:00:00" data-teams="Arsenal – Aston Villa" data-when="So 17.04.2027 · 16:00" data-comp-label="Premier League" data-home="Arsenal" data-away="Aston Villa" data-home-key="ars" data-away-key="AVL">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/avl.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">AVL</span></span><span class="name">Aston Villa</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-04-11T00:00:00" data-teams="Parma – Como 1907" data-when="Ne 11.04.2027 · čas TBA" data-comp-label="Serie A" data-home="Parma" data-away="Como 1907" data-home-key="PAR" data-away-key="com">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/par.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">PAR</span></span><span class="name">Parma</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div></div>
         <div class="mc-meta">
-          <span class="mc-day">So</span>
-          <span class="mc-date">17.04</span>
-          <span class="mc-time">16:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">11.04</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-04-18T00:00:00" data-teams="FC Barcelona – RCD Espanyol de Barcelona" data-when="Ne 18.04.2027 · čas TBA" data-comp-label="La Liga" data-home="FC Barcelona" data-away="RCD Espanyol de Barcelona" data-home-key="fcb" data-away-key="ESP">
@@ -1139,6 +1147,15 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-04-18T00:00:00" data-teams="Como 1907 – Frosinone" data-when="Ne 18.04.2027 · čas TBA" data-comp-label="Serie A" data-home="Como 1907" data-away="Frosinone" data-home-key="com" data-away-key="FRO">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/fro.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">FRO</span></span><span class="name">Frosinone</span></div></div>
+        <div class="mc-meta">
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">18.04</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
+        </div>
+      </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-04-21T00:00:00" data-teams="Celta – FC Barcelona" data-when="St 21.04.2027 · čas TBA" data-comp-label="La Liga" data-home="Celta" data-away="FC Barcelona" data-home-key="CEL" data-away-key="fcb">
         <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/cel.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">CEL</span></span><span class="name">Celta</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/fcb.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-fcb"/></svg></span><span class="name tracked">FC Barcelona</span></div></div>
         <div class="mc-meta">
@@ -1157,27 +1174,18 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-04-24T16:00:00" data-teams="Bournemouth – Arsenal" data-when="So 24.04.2027 · 16:00" data-comp-label="Premier League" data-home="Bournemouth" data-away="Arsenal" data-home-key="BOU" data-away-key="ars">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/bou.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">BOU</span></span><span class="name">Bournemouth</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-04-25T00:00:00" data-teams="Lazio – Como 1907" data-when="Ne 25.04.2027 · čas TBA" data-comp-label="Serie A" data-home="Lazio" data-away="Como 1907" data-home-key="LAZ" data-away-key="com">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/laz.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">LAZ</span></span><span class="name">Lazio</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div></div>
         <div class="mc-meta">
-          <span class="mc-day">So</span>
-          <span class="mc-date">24.04</span>
-          <span class="mc-time">16:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">25.04</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
     </section>
     <section class="month-group" data-month="2027-05">
       <div class="month-header"><span>Květen 2027</span></div>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-05-01T16:00:00" data-teams="Arsenal – Tottenham Hotspur" data-when="So 01.05.2027 · 16:00" data-comp-label="Premier League" data-home="Arsenal" data-away="Tottenham Hotspur" data-home-key="ars" data-away-key="TOT">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/tot.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">TOT</span></span><span class="name">Tottenham Hotspur</span></div></div>
-        <div class="mc-meta">
-          <span class="mc-day">So</span>
-          <span class="mc-date">01.05</span>
-          <span class="mc-time">16:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
-        </div>
-      </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-05-02T00:00:00" data-teams="FC Barcelona – CA Osasuna" data-when="Ne 02.05.2027 · čas TBA" data-comp-label="La Liga" data-home="FC Barcelona" data-away="CA Osasuna" data-home-key="fcb" data-away-key="OSA">
         <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/fcb.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-fcb"/></svg></span><span class="name tracked">FC Barcelona</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/osa.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">OSA</span></span><span class="name">CA Osasuna</span></div></div>
         <div class="mc-meta">
@@ -1196,13 +1204,13 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-05-08T16:00:00" data-teams="Leeds United – Arsenal" data-when="So 08.05.2027 · 16:00" data-comp-label="Premier League" data-home="Leeds United" data-away="Arsenal" data-home-key="LEE" data-away-key="ars">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/lee.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">LEE</span></span><span class="name">Leeds United</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-05-02T00:00:00" data-teams="Como 1907 – Inter Milan" data-when="Ne 02.05.2027 · čas TBA" data-comp-label="Serie A" data-home="Como 1907" data-away="Inter Milan" data-home-key="com" data-away-key="INT">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/int.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">INT</span></span><span class="name">Inter Milan</span></div></div>
         <div class="mc-meta">
-          <span class="mc-day">So</span>
-          <span class="mc-date">08.05</span>
-          <span class="mc-time">16:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">02.05</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
       <article class="match-card t-shared" data-team="fcb,rm" data-competition="laliga" data-date="2027-05-09T00:00:00" data-teams="Real Madrid – FC Barcelona" data-when="Ne 09.05.2027 · čas TBA" data-comp-label="La Liga" data-home="Real Madrid" data-away="FC Barcelona" data-home-key="rm" data-away-key="fcb">
@@ -1214,13 +1222,13 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-05-15T16:00:00" data-teams="Arsenal – Nottingham Forest" data-when="So 15.05.2027 · 16:00" data-comp-label="Premier League" data-home="Arsenal" data-away="Nottingham Forest" data-home-key="ars" data-away-key="NFO">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/nfo.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">NFO</span></span><span class="name">Nottingham Forest</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-05-09T00:00:00" data-teams="Venezia – Como 1907" data-when="Ne 09.05.2027 · čas TBA" data-comp-label="Serie A" data-home="Venezia" data-away="Como 1907" data-home-key="VEN" data-away-key="com">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ven.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">VEN</span></span><span class="name">Venezia</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div></div>
         <div class="mc-meta">
-          <span class="mc-day">So</span>
-          <span class="mc-date">15.05</span>
-          <span class="mc-time">16:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">09.05</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-05-16T00:00:00" data-teams="Real Sociedad – FC Barcelona" data-when="Ne 16.05.2027 · čas TBA" data-comp-label="La Liga" data-home="Real Sociedad" data-away="FC Barcelona" data-home-key="RSO" data-away-key="fcb">
@@ -1241,6 +1249,15 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-05-16T00:00:00" data-teams="Como 1907 – Atalanta" data-when="Ne 16.05.2027 · čas TBA" data-comp-label="Serie A" data-home="Como 1907" data-away="Atalanta" data-home-key="com" data-away-key="ATA">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ata.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">ATA</span></span><span class="name">Atalanta</span></div></div>
+        <div class="mc-meta">
+          <span class="mc-day">Ne</span>
+          <span class="mc-date">16.05</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
+        </div>
+      </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-05-23T00:00:00" data-teams="FC Barcelona – Málaga CF" data-when="Ne 23.05.2027 · čas TBA" data-comp-label="La Liga" data-home="FC Barcelona" data-away="Málaga CF" data-home-key="fcb" data-away-key="MAL">
         <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/fcb.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-fcb"/></svg></span><span class="name tracked">FC Barcelona</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/mal.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">MAL</span></span><span class="name">Málaga CF</span></div></div>
         <div class="mc-meta">
@@ -1259,13 +1276,13 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-05-23T16:00:00" data-teams="Everton – Arsenal" data-when="Ne 23.05.2027 · 16:00" data-comp-label="Premier League" data-home="Everton" data-away="Arsenal" data-home-key="EVE" data-away-key="ars">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/eve.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">EVE</span></span><span class="name">Everton</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-05-23T00:00:00" data-teams="AS Roma – Como 1907" data-when="Ne 23.05.2027 · čas TBA" data-comp-label="Serie A" data-home="AS Roma" data-away="Como 1907" data-home-key="ROM" data-away-key="com">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/rom.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">ROM</span></span><span class="name">AS Roma</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div></div>
         <div class="mc-meta">
           <span class="mc-day">Ne</span>
           <span class="mc-date">23.05</span>
-          <span class="mc-time">16:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
       <article class="match-card t-fcb" data-team="fcb" data-competition="laliga" data-date="2027-05-30T00:00:00" data-teams="Getafe CF – FC Barcelona" data-when="Ne 30.05.2027 · čas TBA" data-comp-label="La Liga" data-home="Getafe CF" data-away="FC Barcelona" data-home-key="GET" data-away-key="fcb">
@@ -1286,13 +1303,13 @@
           <span class="comp-chip comp-laliga">La Liga</span>
         </div>
       </article>
-      <article class="match-card t-ars" data-team="ars" data-competition="epl" data-date="2027-05-30T17:00:00" data-teams="Arsenal – Brighton and Hove Albion" data-when="Ne 30.05.2027 · 17:00" data-comp-label="Premier League" data-home="Arsenal" data-away="Brighton and Hove Albion" data-home-key="ars" data-away-key="BHA">
-        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/ars.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-ars"/></svg></span><span class="name tracked">Arsenal</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/bha.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">BHA</span></span><span class="name">Brighton and Hove Albion</span></div></div>
+      <article class="match-card t-com" data-team="com" data-competition="seriea" data-date="2027-05-30T00:00:00" data-teams="Como 1907 – Genoa" data-when="Ne 30.05.2027 · čas TBA" data-comp-label="Serie A" data-home="Como 1907" data-away="Genoa" data-home-key="com" data-away-key="GEN">
+        <div class="mc-teams"><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/com.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-com"/></svg></span><span class="name tracked">Como 1907</span></div><div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="img/gen.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display=''"><span class="chip-badge" style="display:none" aria-hidden="true">GEN</span></span><span class="name">Genoa</span></div></div>
         <div class="mc-meta">
           <span class="mc-day">Ne</span>
           <span class="mc-date">30.05</span>
-          <span class="mc-time">17:00</span>
-          <span class="comp-chip comp-epl">Premier League</span>
+          <span class="mc-time">--:--</span>
+          <span class="comp-chip comp-seriea">Serie A</span>
         </div>
       </article>
     </section>
@@ -1300,13 +1317,13 @@
   </main>
 
   <div class="note">
-    <strong>Loga klubů:</strong> vedle tohoto HTML souboru vytvoř složku <strong>img/</strong> a nahraj do ní loga jako PNG pojmenovaná podle zkratek — <strong>fcb.png, rm.png, ars.png</strong> pro hlavní kluby a malými písmeny zkratky soupeřů (psg.png, mci.png, bay.png, avl.png…, zkratky vidíš na kartách). Stránka je načte automaticky; kde soubor chybí, zobrazí se stylizovaný odznak. Oficiální znaky si stáhni sám pro osobní použití (jsou to ochranné známky klubů, proto nejsou součástí souboru).
+    <strong>Loga klubů:</strong> vedle tohoto HTML souboru vytvoř složku <strong>img/</strong> a nahraj do ní loga jako PNG pojmenovaná podle zkratek — <strong>fcb.png, rm.png, com.png</strong> pro hlavní kluby a malými písmeny zkratky soupeřů (psg.png, mci.png, bay.png, int.png…, zkratky vidíš na kartách). Stránka je načte automaticky; kde soubor chybí, zobrazí se stylizovaný odznak. Oficiální znaky si stáhni sám pro osobní použití (jsou to ochranné známky klubů, proto nejsou součástí souboru).
     <br><br>
-    <strong>Zatím chybí v přehledu:</strong> další kola Copa del Rey a vyřazovací fáze UCL (doplní se, až budou potvrzené), pohárové zápasy Realu Madrid (Copa del Rey, semifinále Supercopy 3.2.) a anglické poháry Arsenalu.
+    <strong>Zatím chybí v přehledu:</strong> další kola Copa del Rey a Coppa Italia a vyřazovací fáze UCL (doplní se, až budou potvrzené). Zápasy Serie A bez času jsou vedené na neděli a termín se ještě může posunout.
   </div>
 
   <footer>
-    Zdroj: oficiální weby klubů, LaLiga a UEFA · Bez výsledků – jen rozpis · Časy v pražském čase (CET/CEST) · Odznaky týmů jsou vlastní stylizace, nikoli oficiální znaky klubů
+    Zdroj: oficiální weby klubů, LaLiga, Serie A a UEFA · Bez výsledků – jen rozpis · Časy v pražském čase (CET/CEST) · Odznaky týmů jsou vlastní stylizace, nikoli oficiální znaky klubů
   </footer>
 
 </div>
@@ -1382,7 +1399,7 @@
 
     function cardType(card) {
       var comp = card.getAttribute('data-competition');
-      if (comp === 'laliga' || comp === 'epl' || comp === 'chl') return 'league';
+      if (comp === 'laliga' || comp === 'seriea' || comp === 'chl') return 'league';
       return comp;
     }
     function cardMatchesTeam(card, team) {
@@ -1394,7 +1411,7 @@
       var fileKey = key.toLowerCase();
       var img = '<img class="team-logo" src="img/' + fileKey + '.png" alt="" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'\'">';
       var fb;
-      if (key === 'fcb' || key === 'rm' || key === 'ars') {
+      if (key === 'fcb' || key === 'rm' || key === 'com') {
         fb = '<svg style="display:none" viewBox="0 0 40 48" aria-hidden="true"><use href="#badge-' + key + '"/></svg>';
       } else {
         fb = '<span class="chip-badge" style="display:none" aria-hidden="true">' + key + '</span>';

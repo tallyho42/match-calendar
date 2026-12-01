@@ -12,7 +12,7 @@ PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
 def expected_keys(html_path=HTML):
     h = open(html_path, encoding="utf-8").read()
     keys = set(m.lower() for m in re.findall(r'data-(?:home|away)-key="([^"]+)"', h))
-    keys |= {"fcb", "rm", "ars"}                      # hlavni sledovane kluby
+    keys |= {"fcb", "rm", "com"}                      # hlavni sledovane kluby
     keys |= set(re.findall(r'src="img/([a-z0-9_-]+)\.png"', h))
     return sorted(keys)
 
