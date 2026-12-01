@@ -10,10 +10,19 @@ updates.json:
     {"teams": "Arsenal – Brentford", "date": "2027-01-06",   # teams text + CURRENT data-date day
      "new": "2027-01-05T20:30:00"},                          # new local (Czech) datetime
     {"teams": "Real Madrid – Celta", "date": "2026-11-22", "tba": true}   # time unknown again
+  ],
+  "remove": [                             # optional: cancelled matches, outdated placeholders
+    {"teams": "Finále Supercopy de España", "date": "2027-02-06"}
+  ],
+  "add": [                                # optional: new cards
+    {"team": "fcb", "comp": "cup", "label": "Supercopa", "date": "2027-02-02T20:00:00",
+     "home": "FC Barcelona", "away": "Atlético de Madrid", "home_key": "fcb", "away_key": "ATM"},
+    {"team": "fcb,rm", "comp": "draw", "label": "Los Copa", "date": "2026-12-11T00:00:00", "tba": true,
+     "title": "Los Copa del Rey – 1/16 finále"}    # "title" = card without two teams
   ]
 }
 """
-import re, sys, json, datetime
+import os, re, sys, json, html, datetime
 
 args = sys.argv[1:]
 dry = '--dry-run' in args
@@ -50,14 +59,60 @@ def setdt(a, iso, tba=False):
     return a
 
 
+TRACKED = {'fcb', 'rm', 'ars', 'CZE', 'FRA', 'SPA'}
+
+
+def side(name, key):
+    src = 'img/%s.png' % key.lower()
+    if not os.path.exists(os.path.join(os.path.dirname(os.path.abspath(path)), src)):
+        print('  WARNING missing logo', src)
+    if key in ('fcb', 'rm', 'ars'):
+        fallback = ('<svg class="badge-svg" style="display:none" viewBox="0 0 40 48" aria-hidden="true">'
+                    '<use href="#badge-%s"/></svg>' % key)
+    else:
+        fallback = '<span class="chip-badge" style="display:none" aria-hidden="true">%s</span>' % key
+    return ('<div class="mc-team"><span class="badge-wrap"><img class="team-logo" src="%s" alt="" loading="lazy" '
+            'onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'\'">%s</span>'
+            '<span class="%s">%s</span></div>'
+            % (src, fallback, 'name tracked' if key in TRACKED else 'name', html.escape(name)))
+
+
+def newcard(c):
+    e = html.escape
+    accent = 'shared' if ',' in c['team'] else c['team']
+    if 'title' in c:
+        teams, extra = c['title'], ''
+        body = '<div class="mc-special">%s</div>' % e(c['title'])
+    else:
+        teams = '%s – %s' % (c['home'], c['away'])
+        extra = ' data-home="%s" data-away="%s" data-home-key="%s" data-away-key="%s"' % (
+            e(c['home']), e(c['away']), c['home_key'], c['away_key'])
+        body = '<div class="mc-teams">%s%s</div>' % (side(c['home'], c['home_key']), side(c['away'], c['away_key']))
+    a = ('      <article class="match-card t-%s" data-team="%s" data-competition="%s" data-date="%s" '
+         'data-teams="%s" data-when="-" data-comp-label="%s"%s>\n'
+         '        %s\n'
+         '        <div class="mc-meta">\n'
+         '          <span class="mc-day"></span>\n'
+         '          <span class="mc-date"></span>\n'
+         '          <span class="mc-time"></span>\n'
+         '          <span class="comp-chip comp-%s">%s</span>\n'
+         '        </div>\n'
+         '      </article>\n') % (accent, c['team'], c['comp'], c['date'], e(teams), e(c['label']), extra,
+                                   body, c['comp'], e(c['label']))
+    return setdt(a, c['date'], tba=c.get('tba', False))
+
+
 upd = {(u['teams'], u['date']): u for u in cfg.get('updates', [])}
-used, kept, removed = set(), [], []
+drop = {(u['teams'], u['date']) for u in cfg.get('remove', [])}
+used, dropped, kept, removed = set(), set(), [], []
 for i, a in enumerate(arts):
     date = re.search(r'data-date="([^"]+)"', a).group(1)
     teams = re.search(r'data-teams="([^"]+)"', a).group(1)
     if date < cutoff:
         removed.append((date, teams)); continue
     key = (teams, date[:10])
+    if key in drop:
+        dropped.add(key); removed.append((date, teams)); continue
     if key in upd:
         u = upd[key]
         if u.get('tba'):
@@ -69,9 +124,17 @@ for i, a in enumerate(arts):
         used.add(key)
     kept.append((date, i, a))
 
-missing = set(upd) - used
+missing = (set(upd) - used) | (drop - dropped)
 if missing:
-    sys.exit('NO MATCH for updates (check teams text / old date; removed matches cannot be updated): %s' % sorted(missing))
+    sys.exit('NO MATCH for updates/remove (check teams text / old date; removed matches cannot be updated): %s' % sorted(missing))
+
+added = cfg.get('add', [])
+for n, c in enumerate(added):
+    a = newcard(c)
+    teams = re.search(r'data-teams="([^"]+)"', a).group(1)
+    if any('data-teams="%s"' % teams in k and d_[:10] == c['date'][:10] for d_, _, k in kept):
+        sys.exit('DUPLICATE add, card already exists: %s %s' % (teams, c['date'][:10]))
+    kept.append((c['date'], len(arts) + n, a))
 
 kept.sort(key=lambda t: (t[0], t[1]))
 groups = {}
@@ -92,7 +155,7 @@ d = re.sub(r'<span>Aktualizováno [^<]*</span>',
 assert d.count('<article') == d.count('</article>') == len(kept)
 assert d.count('<section') == d.count('</section>')
 
-print('cutoff %s: removed %d, kept %d, updates applied %d' % (cutoff[:10], len(removed), len(kept), len(used)))
+print('cutoff %s: removed %d, kept %d, updates applied %d, added %d' % (cutoff[:10], len(removed), len(kept), len(used), len(added)))
 for r in removed: print('  removed', r[0][:10], r[1])
 horizon = (now + datetime.timedelta(days=14)).strftime('%Y-%m-%dT%H:%M:%S')
 stale = [a for dt_, i, a in kept if now.strftime('%Y-%m-%dT%H:%M:%S') <= dt_ <= horizon and 'čas TBA' in a]
