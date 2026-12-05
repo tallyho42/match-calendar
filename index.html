@@ -249,6 +249,7 @@
   .badge-wrap { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .team-logo { width: 26px; height: 31px; object-fit: contain; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.45)); }
   .badge-svg { width: 26px; height: 31px; flex-shrink: 0; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.45)); }
+  .team-logo[src="img/juv.png"] { filter: invert(1); } /* černé logo by na tmavém pozadí zaniklo */
   .chip-badge {
     display: inline-flex; align-items: center; justify-content: center;
     width: 26px; height: 26px; border-radius: 9px; flex-shrink: 0;
@@ -1311,11 +1312,19 @@
       var HORIZON_DAYS = 14;
       var horizon = new Date(now.getTime() + HORIZON_DAYS * 86400000);
       var stale = [];
+      var waitingForDraw = false;
       cards.forEach(function(c) {
         var d = new Date(c.getAttribute('data-date'));
         if (d < now || d > horizon) return;
         var when = c.getAttribute('data-when') || '';
         if (when.indexOf('čas TBA') !== -1) {
+          // před losem není co doplnit: samotný los a zápasy, které na něj čekají (data-draw = den losu)
+          var draw = c.getAttribute('data-draw');
+          if (c.getAttribute('data-competition') === 'draw' ||
+              (draw && dateOnly(now) <= new Date(draw + 'T00:00:00'))) {
+            waitingForDraw = true;
+            return;
+          }
           stale.push({ teams: c.getAttribute('data-teams'), when: when.split(' · ')[0] });
         }
       });
@@ -1339,7 +1348,9 @@
       } else {
         box.classList.add('ok');
         text.textContent = 'Rozpis je aktuální';
-        detail.textContent = 'Všechny zápasy v příštích ' + HORIZON_DAYS + ' dnech mají potvrzený čas.';
+        detail.textContent = waitingForDraw
+          ? 'Chybějící časy v příštích ' + HORIZON_DAYS + ' dnech čekají na los.'
+          : 'Všechny zápasy v příštích ' + HORIZON_DAYS + ' dnech mají potvrzený čas.';
       }
     })();
 
@@ -1416,7 +1427,7 @@
         next.getAttribute('data-when') + '<span class="comp-chip ' + compChipClass(next) + '">' + compLabel + '</span>';
 
       var target = new Date(next.getAttribute('data-date'));
-      var days = Math.max(0, Math.ceil((target - now) / 86400000));
+      var days = Math.max(0, Math.round((dateOnly(target) - dateOnly(now)) / 86400000)); // kalendářní dny
       var label = days === 0 ? 'Dnes!' : (days === 1 ? 'Za 1 den' : 'Za ' + days + ' dní');
       document.getElementById('nmCount').textContent = label;
     }

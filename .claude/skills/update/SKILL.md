@@ -58,6 +58,7 @@ Uživatel vyvolání `/update` bere jako zadání celého postupu včetně **com
    - `team`: `fcb`, `rm`, `com`, `nat`, nebo víc čárkou (`fcb,rm` pro sdílené losy a finále, `fcb,com` pro vzájemný zápas).
    - Dva týmy: `home`, `away`, `home_key`, `away_key` (`fcb`/`rm`/`com` malými, soupeři zkratkou velkými, národní `CZE`/`FRA`/`SPA`; `SPA`, ne `ESP`, to je Espanyol). Chybějící logo `img/<zkratka>.png` skript ohlásí; doplň ho přes `download_logos.py` (přidej zkratku do `ARTICLES`).
    - Bez dvou týmů (los, neznámý soupeř, finále): jen `title`.
+   - `draw` (`RRRR-MM-DD`): den losu u karty, která na něj čeká (neznámý soupeř nebo čas). Banner ji do konce toho dne ignoruje. Pokud den losu ještě není vyhlášený, dej den, kdy končí předchozí kolo (dřív se losovat nemůže). Datum losu ověř ve dvou zdrojích.
    - **Poháry:** potvrzený termín kola přidej hned, i bez soupeře (`title` "… soupeř po losu"), spolu s kartou losu. Po losu starou kartu `remove` a přidej zápas se soupeři. Zápas podmíněný postupem přidej, až když je potvrzený; výjimka je finále Supercopy (jen pár dní po semifinále), které má neutrální kartu "Finále Supercopy — vítězové semifinále" a po semifinále se nahradí nebo odstraní.
    - Uprav poznámku "Zatím chybí v přehledu" (`.note`) v `index.html`, pokud už neodpovídá.
 6. **Kontrola:**
@@ -70,6 +71,6 @@ Uživatel vyvolání `/update` bere jako zadání celého postupu včetně **com
 
 ## Pravidla stránky, na která pozor
 
-- Banner "Doporučená aktualizace" se zobrazí, když je zápas (i los) do 14 dnů bez potvrzeného času (`čas TBA`). Cíl updatu je dostat banner na zelenou; pokud čas ještě není vyhlášený, nech TBA.
+- Banner "Doporučená aktualizace" se zobrazí, když je zápas do 14 dnů bez potvrzeného času (`čas TBA`). Před losem se nezobrazuje: nepočítají se karty losů ani karty s `data-draw`, jehož den ještě neuplynul. Cíl updatu je dostat banner na zelenou; pokud čas ještě není vyhlášený, nech TBA.
 - Razítko "Aktualizováno" je statický text, skript ho přepisuje; při ruční úpravě bez skriptu ho přepiš ručně.
 - Neodstraňuj záložky ani nepřidávej funkce; update se týká jen dat zápasů.

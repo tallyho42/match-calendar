@@ -18,7 +18,10 @@ updates.json:
     {"team": "fcb", "comp": "cup", "label": "Supercopa", "date": "2027-02-02T20:00:00",
      "home": "FC Barcelona", "away": "Atlético de Madrid", "home_key": "fcb", "away_key": "ATM"},
     {"team": "fcb,rm", "comp": "draw", "label": "Los Copa", "date": "2026-12-11T00:00:00", "tba": true,
-     "title": "Los Copa del Rey – 1/16 finále"}    # "title" = card without two teams
+     "title": "Los Copa del Rey – 1/16 finále"},   # "title" = card without two teams
+    {"team": "fcb", "comp": "cup", "label": "Copa del Rey", "date": "2027-01-06T00:00:00", "tba": true,
+     "title": "Barça — osmifinále, soupeř po losu",
+     "draw": "2026-12-18"}                          # draw day: no banner warning until it has passed
   ]
 }
 """
@@ -99,6 +102,9 @@ def newcard(c):
          '        </div>\n'
          '      </article>\n') % (accent, c['team'], c['comp'], c['date'], e(teams), e(c['label']), extra,
                                    body, c['comp'], e(c['label']))
+    if c.get('draw'):
+        datetime.date.fromisoformat(c['draw'])
+        a = a.replace(' data-comp-label=', ' data-draw="%s" data-comp-label=' % c['draw'], 1)
     return setdt(a, c['date'], tba=c.get('tba', False))
 
 
@@ -158,7 +164,15 @@ assert d.count('<section') == d.count('</section>')
 print('cutoff %s: removed %d, kept %d, updates applied %d, added %d' % (cutoff[:10], len(removed), len(kept), len(used), len(added)))
 for r in removed: print('  removed', r[0][:10], r[1])
 horizon = (now + datetime.timedelta(days=14)).strftime('%Y-%m-%dT%H:%M:%S')
-stale = [a for dt_, i, a in kept if now.strftime('%Y-%m-%dT%H:%M:%S') <= dt_ <= horizon and 'čas TBA' in a]
+
+
+def awaits_draw(a):   # same rule as the page banner
+    m = re.search(r'data-draw="([^"]+)"', a)
+    return 'data-competition="draw"' in a or bool(m and now.strftime('%Y-%m-%d') <= m.group(1))
+
+
+stale = [a for dt_, i, a in kept
+         if now.strftime('%Y-%m-%dT%H:%M:%S') <= dt_ <= horizon and 'čas TBA' in a and not awaits_draw(a)]
 print('TBA within 14 days (banner will warn): %d' % len(stale))
 for a in stale: print('  ', re.search(r'data-when="([^"]+)"', a).group(1), re.search(r'data-teams="([^"]+)"', a).group(1))
 if dry:

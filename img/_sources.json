@@ -19,6 +19,11 @@
   "source": "en:Arsenal F.C. (pageimages, drivejsi beh)",
   "url": ""
  },
+ "ata": {
+  "kind": "wiki",
+  "source": "en clanek prop=images / File:Atalanta BC new logo.svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f2/Atalanta_BC_new_logo.svg/500px-Atalanta_BC_new_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
  "ath": {
   "kind": "wiki",
   "source": "en clanek prop=images / File:Club Athletic Bilbao logo.svg",
@@ -28,6 +33,11 @@
   "kind": "wiki",
   "source": "en clanek prop=images / File:Atletico Madrid Logo 2024.svg",
   "url": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f9/Atletico_Madrid_Logo_2024.svg/500px-Atletico_Madrid_Logo_2024.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "avi": {
+  "kind": "wiki",
+  "source": "en clanek prop=images / File:Real Ávila CF logo.svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3a/Real_%C3%81vila_CF_logo.svg/500px-Real_%C3%81vila_CF_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "avl": {
   "kind": "wiki",
@@ -49,6 +59,11 @@
   "source": "en clanek prop=images / File:Brighton and Hove Albion FC crest.svg",
   "url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d0/Brighton_and_Hove_Albion_FC_crest.svg/500px-Brighton_and_Hove_Albion_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
+ "bol": {
+  "kind": "wiki",
+  "source": "en pageimages / Bologna_F.C._1909_logo.svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Bologna_F.C._1909_logo.svg/500px-Bologna_F.C._1909_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
  "bou": {
   "kind": "wiki",
   "source": "en clanek prop=images / File:AFC Bournemouth (2013).svg",
@@ -63,6 +78,11 @@
   "kind": "wiki",
   "source": "en:Borussia Dortmund (pageimages, drivejsi beh)",
   "url": ""
+ },
+ "cag": {
+  "kind": "wiki",
+  "source": "en clanek prop=images / File:Cagliari Calcio 1920.svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/61/Cagliari_Calcio_1920.svg/500px-Cagliari_Calcio_1920.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "cel": {
   "kind": "wiki",
@@ -83,6 +103,11 @@
   "kind": "wiki",
   "source": "en clanek prop=images / File:Coventry City FC crest.svg",
   "url": "https://upload.wikimedia.org/wikipedia/en/thumb/7/7b/Coventry_City_FC_crest.svg/500px-Coventry_City_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "cre": {
+  "kind": "wiki",
+  "source": "en clanek prop=images / File:US Cremonese logo.svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e1/US_Cremonese_logo.svg/500px-US_Cremonese_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "cry": {
   "kind": "wiki",
@@ -119,6 +144,16 @@
   "source": "en:Feyenoord (pageimages, drivejsi beh)",
   "url": ""
  },
+ "fio": {
+  "kind": "wiki",
+  "source": "en pageimages / ACF_Fiorentina_-_logo_(Italy,_2022).svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/ACF_Fiorentina_-_logo_%28Italy%2C_2022%29.svg/500px-ACF_Fiorentina_-_logo_%28Italy%2C_2022%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "fro": {
+  "kind": "wiki",
+  "source": "en clanek prop=images / File:Frosinone Calcio logo.svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0b/Frosinone_Calcio_logo.svg/500px-Frosinone_Calcio_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
  "ful": {
   "kind": "wiki",
   "source": "en:Fulham F.C. (pageimages, drivejsi beh)",
@@ -128,6 +163,11 @@
   "kind": "wiki",
   "source": "en:Galatasaray S.K. (football) (pageimages, drivejsi beh)",
   "url": ""
+ },
+ "gen": {
+  "kind": "wiki",
+  "source": "en clanek prop=images / File:Genoa CFC crest.svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2c/Genoa_CFC_crest.svg/500px-Genoa_CFC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "get": {
   "kind": "wiki",
@@ -149,10 +189,25 @@
   "source": "en:Ipswich Town F.C. (pageimages, drivejsi beh)",
   "url": ""
  },
+ "juv": {
+  "kind": "wiki",
+  "source": "en pageimages / Juventus_FC_-_logo_black_(Italy,_2020).svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg/500px-Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
  "las": {
   "kind": "wiki",
   "source": "en:LASK (pageimages, drivejsi beh)",
   "url": ""
+ },
+ "laz": {
+  "kind": "wiki",
+  "source": "en clanek prop=images / File:S.S. Lazio badge.svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/ce/S.S._Lazio_badge.svg/500px-S.S._Lazio_badge.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "lec": {
+  "kind": "wiki",
+  "source": "en clanek prop=images / File:US Lecce crest.svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/23/US_Lecce_crest.svg/500px-US_Lecce_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "lee": {
   "kind": "wiki",
@@ -184,6 +239,16 @@
   "source": "en clanek prop=images / File:Manchester City FC badge.svg",
   "url": "https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/Manchester_City_FC_badge.svg/500px-Manchester_City_FC_badge.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
+ "mil": {
+  "kind": "wiki",
+  "source": "en pageimages / Logo_of_AC_Milan.svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Logo_of_AC_Milan.svg/500px-Logo_of_AC_Milan.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "mon": {
+  "kind": "wiki",
+  "source": "en clanek prop=images / File:AC Monza logo (2021).svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a7/AC_Monza_logo_%282021%29.svg/500px-AC_Monza_logo_%282021%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
  "mun": {
   "kind": "wiki",
   "source": "en clanek prop=images / File:Manchester United FC crest.svg",
@@ -208,6 +273,11 @@
   "kind": "wiki",
   "source": "en clanek prop=images / File:CA Osasuna 2024 crest.svg",
   "url": "https://upload.wikimedia.org/wikipedia/en/thumb/3/38/CA_Osasuna_2024_crest.svg/500px-CA_Osasuna_2024_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "par": {
+  "kind": "wiki",
+  "source": "en pageimages / Logo_Parma_Calcio_1913_(adozione_2016).svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_Parma_Calcio_1913_%28adozione_2016%29.svg/500px-Logo_Parma_Calcio_1913_%28adozione_2016%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  "psg": {
   "kind": "wiki",
@@ -254,6 +324,11 @@
   "source": "en clanek prop=images / File:Sabah FC (Azerbaijan).png",
   "url": "https://upload.wikimedia.org/wikipedia/en/a/a9/Sabah_FC_%28Azerbaijan%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
+ "sas": {
+  "kind": "wiki",
+  "source": "en clanek prop=images / File:US Sassuolo Calcio logo.svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1c/US_Sassuolo_Calcio_logo.svg/500px-US_Sassuolo_Calcio_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
  "scp": {
   "kind": "wiki",
   "source": "en:Sporting CP (pageimages, drivejsi beh)",
@@ -279,19 +354,39 @@
   "source": "en clanek prop=images / File:Logo Sunderland.svg",
   "url": "https://upload.wikimedia.org/wikipedia/en/thumb/7/77/Logo_Sunderland.svg/500px-Logo_Sunderland.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
+ "tor": {
+  "kind": "wiki",
+  "source": "en clanek prop=images / File:Torino FC Logo.svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2e/Torino_FC_Logo.svg/500px-Torino_FC_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
  "tot": {
   "kind": "wiki",
   "source": "en:Tottenham Hotspur F.C. (pageimages, drivejsi beh)",
   "url": ""
+ },
+ "udi": {
+  "kind": "wiki",
+  "source": "en clanek prop=images / File:Udinese Calcio logo.svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/ce/Udinese_Calcio_logo.svg/500px-Udinese_Calcio_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "val": {
   "kind": "wiki",
   "source": "en clanek prop=images / File:Valenciacf.svg",
   "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/ce/Valenciacf.svg/500px-Valenciacf.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
+ "ven": {
+  "kind": "wiki",
+  "source": "en clanek prop=images / File:Venezia FC crest.svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/39/Venezia_FC_crest.svg/500px-Venezia_FC_crest.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
  "vil": {
   "kind": "wiki",
   "source": "en clanek prop=images / File:Villarreal CF logo-en.svg",
   "url": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b9/Villarreal_CF_logo-en.svg/500px-Villarreal_CF_logo-en.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "zar": {
+  "kind": "wiki",
+  "source": "en clanek prop=images / File:Real Zaragoza logo.svg",
+  "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/69/Real_Zaragoza_logo.svg/500px-Real_Zaragoza_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  }
 }

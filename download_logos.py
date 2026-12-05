@@ -123,6 +123,26 @@ ARTICLES = {
     "sla": ("SK Slavia Prague", "cs"),
     "bvb": ("Borussia Dortmund", "de"),
     "ahl": ("Al Ahly SC", "ar"),
+    # Serie A a Copa del Rey
+    "ata": ("Atalanta BC", "it"),
+    "bol": ("Bologna FC 1909", "it"),
+    "cag": ("Cagliari Calcio", "it"),
+    "cre": ("US Cremonese", "it"),
+    "fio": ("ACF Fiorentina", "it"),
+    "fro": ("Frosinone Calcio", "it"),
+    "gen": ("Genoa CFC", "it"),
+    "juv": ("Juventus FC", "it"),
+    "laz": ("SS Lazio", "it"),
+    "lec": ("US Lecce", "it"),
+    "mil": ("AC Milan", "it"),
+    "mon": ("AC Monza", "it"),
+    "par": ("Parma Calcio 1913", "it"),
+    "sas": ("US Sassuolo Calcio", "it"),
+    "tor": ("Torino FC", "it"),
+    "udi": ("Udinese Calcio", "it"),
+    "ven": ("Venezia FC", "it"),
+    "zar": ("Real Zaragoza", "es"),
+    "avi": ("Real Ávila CF", "es"),
 }
 
 # hledany vyraz na Commons, kdyz clanek zadne pouzitelne logo nenabidne
